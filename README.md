@@ -1,3 +1,5 @@
+![DOHO LAB · Indie Game Studio](https://github.com/user-attachments/assets/c3e87803-4a3a-4aa4-b8cc-36a4891ca3f0)
+
 # DOHO LAB
 
 DOHO LAB은 일상의 풍경을 게임으로 옮기는 인디 스튜디오입니다.
